@@ -62,7 +62,10 @@ suspend fun syncScreenTime(repo: AppRepository) = withContext(Dispatchers.IO) {
     repo.change { current ->
         // Permission can be disabled while the Android query is in progress.
         if(!current.settings.screenTimeEnabled) current else {
-            val kept=readings.filter { fresh -> current.observations.none {it.id==fresh.id && ((!it.origin.uncertain && fresh.origin.uncertain) || it.stamp.createdAt>fresh.stamp.createdAt)} }
+            val kept=readings.filter { fresh ->
+                val existing=current.observations.firstOrNull {it.id==fresh.id}
+                screenTimeReadingShouldApply(existing,fresh,fresh.id!="usage-screen-${today.id}")
+            }
             current.copy(days=(current.days+days).distinctBy {it.id},
                 metrics=if(current.metrics.any {it.id=="screen_time"}) current.metrics else current.metrics+Metric("screen_time","Screen time","Duration","min",0.0,2880.0,"unlocked-screen-minutes",hidden=true,order=current.metrics.size),
                 observations=kept.fold(current.observations) { rows,row->rows.replace(row) {id} },
