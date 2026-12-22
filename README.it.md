@@ -32,6 +32,22 @@ Le [note sulle schermate](docs/screenshots/README.md) descrivono come sono state
 - **Confrontare serie storiche.** Le versioni compatibili di un indicatore condividono lo stesso grafico. Puoi filtrare per versione o fonte e scegliere la vista combinata o separata (**Combined / Separate**). I vecchi dati **Mood** si possono leggere insieme ai dati compatibili **Mood (Happiness)**. Le serie per data di calendario restano distinte da quelle per giornata di registrazione.
 - **Importare ed esportare.** Prima di salvare puoi verificare i risultati da CSV e XLSX o il testo estratto sul dispositivo da immagini e PDF. Puoi gestire i duplicati e annullare un’importazione. L’app conserva la provenienza dei dati e lascia indeterminati i punteggi sconosciuti. Puoi esportare un CSV o creare un backup cifrato con password che include attrezzatura, obiettivi, riflessioni e impostazioni.
 
+### Monitorare le abitudini
+
+Apri **Habits** e tocca **Add habit**. Scegli la data di inizio e imposta un obiettivo per uno o più giorni, settimane o mesi. Le settimane e i mesi seguono il calendario.
+
+| Tipo di obiettivo | Esempio | Come si calcolano i progressi |
+| --- | --- | --- |
+| **Check-ins** | Fare stretching una volta al giorno | Quando hai finito, tocca **Check in**. Se sbagli, puoi annullare la registrazione. |
+| **Quantity** | Dedicare 60 minuti alla settimana al lavoro di gambe | I minuti si sommano, anche se li distribuisci tra più sessioni brevi. |
+| **Qualifying sessions** | Fare tre sessioni di lavoro di gambe alla settimana, ciascuna di almeno 20 minuti | Ogni sessione deve raggiungere la durata minima. Due sessioni da 10 minuti non valgono come una da 20. |
+
+Per un singolo check-in o una singola sessione valida a intervalli di più giorni, puoi scegliere tra **Fixed blocks** e **Countdown**. Con **Fixed blocks** le scadenze restano fisse. Con **Countdown** il conteggio riparte ogni volta che raggiungi l’obiettivo.
+
+Apri un’abitudine per vedere i progressi, la serie in corso e la serie migliore. Ogni serie conta i periodi consecutivi in cui hai raggiunto l’obiettivo. Se chiudi la settimana con 45 minuti su 60, la serie si interrompe, ma il punteggio di costanza (**Consistency**) tiene conto del 75% raggiunto quella settimana. I periodi più recenti pesano di più.
+
+In **History** puoi aggiungere registrazioni dimenticate o correggere quelle passate. Le modifiche all’obiettivo si applicano dal periodo successivo e lasciano invariati gli obiettivi precedenti. Puoi archiviare un’abitudine e ripristinarla in seguito.
+
 ### Come leggere i grafici
 
 Il grafico si apre sul mese dell’ultima osservazione che soddisfa i filtri. **Week** e **Month** mostrano linee giornaliere, **3M** mostra medie settimanali per trimestre solare e **Year** e **All time** mostrano medie mensili. Puoi anche selezionare gli ultimi **7, 30 o 90 giorni**. Usa le frecce o scorri lateralmente per cambiare periodo. **Jump to today** riporta alla data odierna.

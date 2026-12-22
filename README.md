@@ -32,6 +32,22 @@ Screenshot provenance and the fixture are documented in [the screenshot notes](d
 - **Explore quieter charts:** compatible historical/current revisions share charts, with revision/source filters and **Combined / Separate** views. Historical Mood joins compatible Mood (Happiness) data. Calendar dates and tracking-day dates remain distinct analytical series.
 - **Import and export:** review CSV/XLSX results and on-device image/PDF OCR before saving, with duplicate handling and undo. Preserve provenance and unknown scores. Export CSV or password-encrypted backups containing equipment, goals, reflections and settings.
 
+### Habit tracking
+
+Open **Habits** and tap **Add habit**. Choose a start date and set a goal for one or more days, calendar weeks, or calendar months.
+
+| Goal type | Example | What counts |
+| --- | --- | --- |
+| **Check-ins** | Stretch once a day | Check in when you finish. You can undo an accidental check-in. |
+| **Quantity** | Practise footwork for 60 minutes a week | Every minute adds to the total, even across short sessions. |
+| **Qualifying sessions** | Do three footwork sessions of at least 20 minutes each week | Each session must meet the minimum on its own. Two 10-minute sessions don’t count as one. |
+
+For one check-in or one qualifying session every few days, choose **Fixed blocks** to keep the same schedule or **Countdown** to restart the interval each time you meet the goal.
+
+Open a habit to see your progress, current streak, and best streak. A streak counts consecutive periods in which you met the goal. If you finish a week with 45 of 60 minutes, the streak ends, but **Consistency** gives you 75% credit for that week. Recent periods carry more weight.
+
+Use **History** to add missed entries or correct past ones. Goal changes take effect next period, so earlier entries keep their original goals. You can archive a habit and restore it later.
+
 ### Chart views
 
 Charts open in the month containing the latest matching observation. **Week** and **Month** show daily lines; **3M** shows weekly averages within a calendar quarter; **Year** and **All time** show monthly averages. Trailing **7 / 30 / 90-day** windows are also available. Use arrows or swipes to browse, and **Jump to today** to return to the present.
